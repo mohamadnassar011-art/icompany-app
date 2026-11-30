@@ -1,0 +1,44 @@
+[
+  {
+    "id": "prv-01",
+    "title": "iCompany — Nautilus Brand Pack & Play Icon",
+    "client": "Internal — Gozoor",
+    "folder": "STUDIO",
+    "date": "2026-11-30",
+    "status": "waiting",
+    "note": "Includes 512px Play icon, adaptive layers, and 1024x500 feature graphic.",
+    "images": [
+      {
+        "src": "assets/brand/lockup-horizontal-light.png",
+        "caption": "Official horizontal color lockup on Warm Alabaster (#F5F3EE)"
+      },
+      {
+        "src": "assets/brand/lockup-horizontal-dark.png",
+        "caption": "Official horizontal color lockup on Obsidian Navy (#0B111A)"
+      },
+      {
+        "src": "assets/brand/lockup-stacked-light.png",
+        "caption": "Stacked color lockup on Warm Alabaster"
+      },
+      {
+        "src": "assets/brand/lockup-stacked-dark.png",
+        "caption": "Stacked color lockup on Obsidian Navy"
+      }
+    ]
+  },
+  {
+    "id": "prv-02",
+    "title": "Android 12+ Cold-Start Splash Screen",
+    "client": "Internal — Gozoor",
+    "folder": "APP",
+    "date": "2026-11-30",
+    "status": "waiting",
+    "note": "Centered inside 160dp circular viewport safe zone for Android 12 through 16.",
+    "images": [
+      {
+        "src": "assets/brand/splash-icon-1152.png",
+        "caption": "Standalone 1152px splash icon on transparent background"
+      }
+    ]
+  }
+]
