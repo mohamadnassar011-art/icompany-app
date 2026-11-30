@@ -1,8 +1,8 @@
 {
   "name": "iCompany",
   "short_name": "iCompany",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#F5F3EE",
   "theme_color": "#16242E",
